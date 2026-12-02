@@ -1,0 +1,5 @@
+200 GETs anônimos em /api/estatisticas (1 POST no meio invalida a tag 'pedidos')
+  faltas (geradas pelo endpoint):   2  média 7.32 ms
+  acertos (servidos do cache)   : 198  média 0.67 ms  p95 0.95 ms
+  taxa de acerto: 99.0%
+50 GETs autenticados (Authorization presente): sempre gerados, média 8.09 ms (não entram no cache compartilhado)

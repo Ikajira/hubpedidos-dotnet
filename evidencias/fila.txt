@@ -1,0 +1,6 @@
+Produção: 600 pedidos a 300/s (2 s). Banco: 2 ms por operação, limite de 2 conexões. Cada pedido = 2 operações no consumidor.
+Cenário                                  Aceitos Rejeit. Descart. Process. Prof.máx Prof.méd  Espera p95 Pico banco  Duração
+A: cap 20, 2 consumidores, Wait              516      84        0      516       20     17.4      80.4ms          2    2.09s
+B: cap 200, 2 consumidores, Wait             600       0        0      600      100     49.4     379.8ms          2    2.40s
+C: cap 20, 8 consumidores, Wait              524      76        0      524       20     15.8      80.3ms          2    2.10s
+D: cap 20, 2 consumidores, DropOldest        600       0       81      519       20     16.8      67.3ms          2    2.08s

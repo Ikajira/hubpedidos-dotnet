@@ -1,0 +1,35 @@
+$ curl -s -X POST $API/api/pedidos -H "Authorization: Bearer cliente:ana" -d @pedido.json
+{"id":"9a865a9f04f244c7a9c9b9ec2363d9bc","categoria":"Padrao","encaminhamento":"Fila padrão: 1 item(ns), separação em até 48 h."}
+
+$ curl -i $API/api/v2/pedidos/{id}
+HTTP/1.1 200 OK
+Content-Length: 263
+Content-Type: application/json
+Cache-Control: private, no-cache
+ETag: "D4AC9D04BDDFF286"
+
+{"id":"9a865a9f04f244c7a9c9b9ec2363d9bc","cliente":"ana","status":"Recebido","total":{"valor":199.9,"moeda":"BRL"},"itens":[{"sku":"TECLADO","quantidade":1,"precoUnitario":199.9}],"categoria":"Padrao","versao":1,"atualizadoEm":"2026-11-26T05:33:17.3898611+00:00"}
+
+
+$ curl -i $API/api/v2/pedidos/{id} -H 'If-None-Match: "D4AC9D04BDDFF286"'
+HTTP/1.1 304 Not Modified
+Cache-Control: private, no-cache
+ETag: "D4AC9D04BDDFF286"
+
+
+$ curl -i $API/api/v2/pedidos/{id} -H 'If-None-Match: "ETAG-ANTIGA"'
+HTTP/1.1 200 OK
+ETag: "D4AC9D04BDDFF286"
+
+$ curl -i $API/api/v1/pedidos/{id}   (cliente legado)
+HTTP/1.1 200 OK
+Content-Length: 132
+Content-Type: application/json
+Cache-Control: private, no-cache
+ETag: "4D812AF9520D0861"
+Deprecation: @1798761600
+Sunset: Thu, 01 Jul 2027 00:00:00 GMT
+Link: </api/v2/pedidos/9a865a9f04f244c7a9c9b9ec2363d9bc>; rel="successor-version"
+
+{"id":"9a865a9f04f244c7a9c9b9ec2363d9bc","cliente":"ana","status":"Recebido","total":199.9,"quantidadeItens":1,"categoria":"Padrao"}
+

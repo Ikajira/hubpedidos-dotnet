@@ -1,0 +1,6 @@
+Carga: rota=consultar taxa=200 req/s concorrência máx.=64 duração=10s aquecimento=2s alvo=http://127.0.0.1:5091/
+Janela medida: 05:30:13 a 05:30:24 UTC
+Requisições: 1259  |  Throughput: 119.8 req/s  |  Erros: 0 (0.00%)
+Latência (todas)  p50=520.43 ms  p95=544.56 ms  p99=544.97 ms  máx=546.95 ms
+Latência (sucesso) p50=520.43 ms  p95=544.56 ms  p99=544.97 ms
+Status: 200=1259

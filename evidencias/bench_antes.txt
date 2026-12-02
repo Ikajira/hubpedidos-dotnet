@@ -1,0 +1,20 @@
+Ambiente
+  SDK/Runtime : .NET 10.0.15  |  Config: Release
+  SO          : Ubuntu 24.04.5 LTS X64
+  CPU         : Intel(R) Xeon(R) Processor @ 2.10GHz  (2 núcleos lógicos)
+  GC          : Workstation, latência Interactive
+  Job         : aquecimento 5 iterações, 15 iterações medidas, operações por iteração ajustadas para ~100 ms
+
+Método                              Linhas        Média    DesvPad      Mediana    Alocado/op  Razão
+Baseline (string.Split)                100     38.97 µs    1.67 µs     38.57 µs      102.3 KB   1.00
+Span (MemoryExtensions.Split)          100     29.05 µs    0.75 µs     29.30 µs       40.9 KB   0.75
+Incremental (Stream + ArrayPool)       100     81.53 µs   16.25 µs     83.70 µs       41.7 KB   2.09
+Baseline (string.Split)             10,000    16.031 ms   3.220 ms    16.038 ms      10.34 MB   1.00
+Span (MemoryExtensions.Split)       10,000     7.556 ms   5.825 ms     5.418 ms       4.19 MB   0.47
+Incremental (Stream + ArrayPool)    10,000     4.378 ms  695.56 µs     4.387 ms       4.21 MB   0.27
+
+Fluxo incremental: lote pequeno x grande
+     1,000 linhas |   0.05 MB |      0.9 ms |    58.9 MB/s |  1,163,738 linhas/s | alocado    0.0 MB | pico do processo 178 MB
+   200,000 linhas |  11.10 MB |     81.6 ms |   136.0 MB/s |  2,450,677 linhas/s | alocado    0.0 MB | pico do processo 212 MB
+
+ClassificadorPedido.Classificar (6 itens): média 68.4 ns | desvio 3.5 ns | alocado/op 56 B

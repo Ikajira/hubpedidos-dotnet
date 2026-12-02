@@ -1,0 +1,24 @@
+$ ./revisar.sh   (código íntegro)
+[OK]    restore (2 s)
+[OK]    build (2 s)
+[OK]    formato (13 s)
+[OK]    testes (13 s)
+Resultado: 159 aprovados, 0 falha(s).
+Revisão aprovada.
+
+$ ./revisar.sh   (limite de alto valor alterado para 5.001 de propósito)
+[OK]    restore (1 s)
+[OK]    build (5 s)
+[OK]    formato (12 s)
+[FALHA] testes (6 s) - causa:
+                    FalhaTesteException: esperado <AltoValor>, obtido <Padrao>
+            [FALHA] U1  Classificar: total exatamente R$ 5.000 (limite) => AltoValor
+Revisão bloqueada na etapa 'testes'.
+código de saída: 1
+
+$ ./revisar.sh   (int.Parse sem cultura inserido de propósito)
+[OK]    restore (1 s)
+[FALHA] build (2 s) - causa:
+          src/HubPedidos.Application/Importacao/Importadores.cs(28,49): error CA1305: The behavior of 'int.Parse(string)' could vary based on the current user's locale settings. Replace this call in 'ImportadorBaseline.Importar(string)' with a call to 'int.Parse(string, IFormatProvider)'. (https://learn.microsoft.com/dotnet/fundamentals/code-analysis/quality-rules/ca1305) [src/HubPedidos.Application/HubPedidos.Application.csproj]
+Revisão bloqueada na etapa 'build'.
+código de saída: 1

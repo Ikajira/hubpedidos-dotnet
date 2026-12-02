@@ -1,0 +1,9 @@
+HubPedidos.Tests | .NET 10.0.15, Ubuntu 24.04.5 LTS | casos=6 repetições=1 semente=2026
+  [OK]    U6  Compatibilidade: cliente v1 congelado continua funcional com v2 publicada  (492 ms)
+  [OK]    U6  v2: mudança incompatível documentada (total vira objeto e itens são expostos)  (89 ms)
+  [OK]    U6  ValidateOnBuild detecta dependência cativa (singleton que recebe scoped)  (2 ms)
+  [OK]    U6  Arquitetura: Domain não referencia projetos; Application só referencia Domain  (1 ms)
+  [OK]    U6  IoC: grafo valida no build (ValidateOnBuild) e scoped não é resolvido da raiz  (39 ms)
+  [OK]    U6  Versão não suportada responde 400 com as versões aceitas  (67 ms)
+U6=6 
+Resultado: 6 aprovados, 0 falha(s).

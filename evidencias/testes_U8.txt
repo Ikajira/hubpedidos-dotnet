@@ -1,0 +1,9 @@
+HubPedidos.Tests | .NET 10.0.15, Ubuntu 24.04.5 LTS | casos=6 repetições=1 semente=2026
+  [OK]    U8  Fila cheia na API: terceiro pedido recebe 429 e não é gravado  (549 ms)
+  [OK]    U8  Fluxo assíncrono: pedido sai de Recebido para Processado pelo consumidor  (118 ms)
+  [OK]    U8  Criação 201 com Location e consulta pelo endereço devolvido  (53 ms)
+  [OK]    U8  Validação: 400 com ProblemDetails para DTO inválido e para regra de domínio  (55 ms)
+  [OK]    U8  Ambiente Testing recusa banco de desenvolvimento  (7 ms)
+  [OK]    U8  Importação de lote: só admin; leitura incremental do corpo  (69 ms)
+U8=6 
+Resultado: 6 aprovados, 0 falha(s).

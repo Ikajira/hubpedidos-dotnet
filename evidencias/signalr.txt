@@ -1,0 +1,21 @@
+05:32:36.308 [ana] estado: Conectado (HubConnectionState.Connected)
+05:32:36.320 [bia] estado: Conectado (HubConnectionState.Connected)
+05:32:36.700 [ana] pedido criado c913d288…
+05:32:37.016 [ana] AcompanharPedido(c913d288…) => autorizado
+05:32:37.307 [ana] evento PedidoAtualizado {"pedidoId":"c913d28800524f0084b28084d4cc10e5","status":"Processado","versao":2,"instante":"2026-11-26T05:32:36.9953361+00:00"}
+05:32:37.319 [bia] AcompanharPedido(c913d288…) => negado pelo servidor
+05:32:39.127 [ana] pedido criado 2b4823f2…
+05:32:39.424 [ana] AcompanharPedido(2b4823f2…) => autorizado
+05:32:39.425 [proxy] queda de rede simulada por 2500 ms
+05:32:39.431 [bia] estado: Reconectando (ações dependentes da conexão desabilitadas)
+05:32:39.431 [ana] estado: Reconectando (ações dependentes da conexão desabilitadas)
+05:32:41.926 [proxy] rede restabelecida
+05:32:42.949 [ana] estado: Conectado após reconexão; reautorizando grupos e reconciliando por HTTP
+05:32:42.949 [bia] estado: Conectado após reconexão; reautorizando grupos e reconciliando por HTTP
+05:32:43.563 [ana] reconciliação HTTP c913d288…: status=Processado versão=2
+05:32:44.174 [ana] reconciliação HTTP 2b4823f2…: status=Processado versão=2
+05:32:44.947 [ana] stream Progresso: 5% → 10% → 15% → 20% ... cancelado pelo cliente
+05:32:44.948 Resumo: ana recebeu 1 evento(s) por SignalR; bia recebeu 0.
+05:32:44.948 Evento de 2b4823f2… chegou por SignalR? não (perdido na queda; estado recuperado pela reconciliação HTTP)
+05:32:44.948 [ana] estado: Desconectado
+05:32:44.949 [bia] estado: Desconectado

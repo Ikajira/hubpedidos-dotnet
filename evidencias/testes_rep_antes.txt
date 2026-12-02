@@ -1,0 +1,21 @@
+HubPedidos.Tests | .NET 10.0.15, Ubuntu 24.04.5 LTS | casos=50 repetições=10 semente=7
+  rodada  1: acumulado 50 ok, 0 falha(s)
+  rodada  2: acumulado 100 ok, 0 falha(s)
+  rodada  3: acumulado 150 ok, 0 falha(s)
+  [FALHA] U4  Worker: parada conclui a fila e drena os itens já aceitos; duplicado é ignorado
+          FalhaTesteException: processados (30 menos 1 falha simulada): esperado <29>, obtido <0>
+  rodada  4: acumulado 199 ok, 1 falha(s)
+  rodada  5: acumulado 249 ok, 1 falha(s)
+  rodada  6: acumulado 299 ok, 1 falha(s)
+  rodada  7: acumulado 349 ok, 1 falha(s)
+  [FALHA] U4  Worker: parada conclui a fila e drena os itens já aceitos; duplicado é ignorado
+          FalhaTesteException: processados (30 menos 1 falha simulada): esperado <29>, obtido <0>
+  rodada  8: acumulado 398 ok, 2 falha(s)
+  [FALHA] U4  Worker: parada conclui a fila e drena os itens já aceitos; duplicado é ignorado
+          FalhaTesteException: processados (30 menos 1 falha simulada): esperado <29>, obtido <0>
+  rodada  9: acumulado 447 ok, 3 falha(s)
+  [FALHA] U4  Worker: parada conclui a fila e drena os itens já aceitos; duplicado é ignorado
+          FalhaTesteException: processados (30 menos 1 falha simulada): esperado <29>, obtido <0>
+  rodada 10: acumulado 496 ok, 4 falha(s)
+U1=26 U2=5 U4=5 U6=5 U7=3 U8=6 
+Resultado: 496 aprovados, 4 falha(s).

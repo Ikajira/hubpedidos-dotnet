@@ -1,0 +1,6 @@
+HubPedidos.Tests | .NET 10.0.15, Ubuntu 24.04.5 LTS | casos=3 repetições=1 semente=2026
+  [OK]    U7  Output cache: acerto na leitura pública, variação por query, invalidação por tag e exclusão de autenticados  (587 ms)
+  [OK]    U7  Autorização: anônimo 401, outro cliente não enxerga (404) nem cria em nome alheio (403)  (97 ms)
+  [OK]    U7  ETag: estável, 304 com If-None-Match, 200 com valor inválido e nova ETag após mudança  (64 ms)
+U7=3 
+Resultado: 3 aprovados, 0 falha(s).

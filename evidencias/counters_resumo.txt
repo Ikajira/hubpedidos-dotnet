@@ -1,0 +1,27 @@
+[antes: Banco:LimiteConexoes=1] janela de medição da rota de criação 05:29:54 a 05:30:09 UTC (16 amostras de 1 s)
+  CPU do processo (%)                média     12.93   máx     50.20
+  Working set (MB)                   média    118.06   máx    123.98
+  Heap do GC (MB)                    média      8.98   máx     15.82
+  Taxa de alocação (MB/s)            média      1.73   máx      1.79
+  Coletas gen0 por s                 média      0.19   máx      1.00
+  Coletas gen2 por s                 média      0.00   máx      0.00
+  Tempo em GC (%)                    média      0.00   máx      0.00
+  Threads do ThreadPool              média      4.81   máx      5.00
+  Fila do ThreadPool                 média      0.00   máx      0.00
+  Exceções por s                     média      0.00   máx      0.00
+  Contenção de lock por s            média      0.06   máx      1.00
+  Profundidade da fila de pedidos    média     98.62   máx    100.00
+
+[depois: Banco:LimiteConexoes=4] janela de medição da rota de criação 05:30:29 a 05:30:44 UTC (16 amostras de 1 s)
+  CPU do processo (%)                média     14.39   máx     47.82
+  Working set (MB)                   média    120.73   máx    130.74
+  Heap do GC (MB)                    média     11.16   máx     22.28
+  Taxa de alocação (MB/s)            média      2.55   máx      2.80
+  Coletas gen0 por s                 média      0.25   máx      1.00
+  Coletas gen2 por s                 média      0.00   máx      0.00
+  Tempo em GC (%)                    média      0.00   máx      0.00
+  Threads do ThreadPool              média      6.00   máx      6.00
+  Fila do ThreadPool                 média      0.19   máx      3.00
+  Exceções por s                     média      0.00   máx      0.00
+  Contenção de lock por s            média      1.81   máx      6.00
+  Profundidade da fila de pedidos    média      0.81   máx      8.00

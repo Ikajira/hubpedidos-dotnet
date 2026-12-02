@@ -1,0 +1,11 @@
+Spans coletados: 13367
+Span                                  Qtde   Média ms      p50      p95      p99    Soma s
+banco.espera                          4109     234.55    75.54   536.40   546.55    963.77
+http GET /api/v2/pedidos/{id}         1544     496.06   523.92   547.20   555.03    765.91
+http POST /api/pedidos                2750      70.44     0.17   400.28  1327.34    193.71
+fila.processar                         855     130.14    87.52   279.49  1088.11    111.27
+banco.operacao                        4109       7.98     7.66     8.85     9.71     32.78
+
+Requisição mais lenta: http POST /api/pedidos (1544.18 ms), trace 8e8dd044a28b58786854ab29c583eb58
+  +    0.34 ms  banco.espera         547.50 ms
+  +  547.83 ms  banco.operacao         8.45 ms

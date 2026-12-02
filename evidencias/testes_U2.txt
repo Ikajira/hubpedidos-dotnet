@@ -1,0 +1,11 @@
+HubPedidos.Tests | .NET 10.0.15, Ubuntu 24.04.5 LTS | casos=7 repetições=1 semente=2026
+  [OK]    U2  Escrita em lote: 1.000 recibos com lote de 100 geram 11 flushes, não 1.000  (7 ms)
+  [OK]    U2  Pooling: cancelamento no meio da leitura devolve o buffer  (19 ms)
+  [OK]    U2  Entrada vazia e incompleta: as três implementações concordam  (3 ms)
+  [OK]    U2  Incremental: UTF-8 multibyte e linha partidos entre blocos de 7 bytes  (50 ms)
+  [OK]    U2  Pooling: limite excedido lança exceção e o buffer é devolvido  (2 ms)
+  [OK]    U2  Equivalência: baseline, Span e incremental produzem o mesmo resultado (1.000 linhas)  (12 ms)
+          fluxo de 103.5 MB, pico de memória viva 0.8 MB
+  [OK]    U2  Fluxo grande (~100 MB gerado sob demanda) sem carregar o corpo em memória  (3182 ms)
+U2=7 
+Resultado: 7 aprovados, 0 falha(s).

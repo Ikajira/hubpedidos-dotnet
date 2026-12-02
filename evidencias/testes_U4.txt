@@ -1,0 +1,8 @@
+HubPedidos.Tests | .NET 10.0.15, Ubuntu 24.04.5 LTS | casos=5 repetições=1 semente=2026
+  [OK]    U4  Backpressure: produtor espera vaga e respeita cancelamento  (117 ms)
+  [OK]    U4  Worker: parada conclui a fila e drena os itens já aceitos; duplicado é ignorado  (290 ms)
+  [OK]    U4  Fila Wait cheia: TryWrite falha e a rejeição é contada (vira HTTP 429)  (0 ms)
+  [OK]    U4  Fila DropOldest: descarte é contado separado de rejeição  (0 ms)
+  [OK]    U4  SemaphoreSlim: teto de 3 respeitado e nenhum slot perdido com 50% de exceções  (222 ms)
+U4=5 
+Resultado: 5 aprovados, 0 falha(s).

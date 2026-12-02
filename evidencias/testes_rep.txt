@@ -1,0 +1,43 @@
+HubPedidos.Tests | .NET 10.0.15, Ubuntu 24.04.5 LTS | casos=53 repetições=20 semente=7
+          fluxo de 103.5 MB, pico de memória viva 1.0 MB
+  rodada  1: acumulado 53 ok, 0 falha(s)
+          fluxo de 103.5 MB, pico de memória viva 2.4 MB
+  rodada  2: acumulado 106 ok, 0 falha(s)
+          fluxo de 103.5 MB, pico de memória viva 2.4 MB
+  rodada  3: acumulado 159 ok, 0 falha(s)
+          fluxo de 103.5 MB, pico de memória viva 2.4 MB
+  rodada  4: acumulado 212 ok, 0 falha(s)
+          fluxo de 103.5 MB, pico de memória viva 2.9 MB
+  rodada  5: acumulado 265 ok, 0 falha(s)
+          fluxo de 103.5 MB, pico de memória viva 2.9 MB
+  rodada  6: acumulado 318 ok, 0 falha(s)
+          fluxo de 103.5 MB, pico de memória viva 3.0 MB
+  rodada  7: acumulado 371 ok, 0 falha(s)
+          fluxo de 103.5 MB, pico de memória viva 3.0 MB
+  rodada  8: acumulado 424 ok, 0 falha(s)
+          fluxo de 103.5 MB, pico de memória viva 3.0 MB
+  rodada  9: acumulado 477 ok, 0 falha(s)
+          fluxo de 103.5 MB, pico de memória viva 3.5 MB
+  rodada 10: acumulado 530 ok, 0 falha(s)
+          fluxo de 103.5 MB, pico de memória viva 3.5 MB
+  rodada 11: acumulado 583 ok, 0 falha(s)
+          fluxo de 103.5 MB, pico de memória viva 3.5 MB
+  rodada 12: acumulado 636 ok, 0 falha(s)
+          fluxo de 103.5 MB, pico de memória viva 3.6 MB
+  rodada 13: acumulado 689 ok, 0 falha(s)
+          fluxo de 103.5 MB, pico de memória viva 3.1 MB
+  rodada 14: acumulado 742 ok, 0 falha(s)
+          fluxo de 103.5 MB, pico de memória viva 3.1 MB
+  rodada 15: acumulado 795 ok, 0 falha(s)
+          fluxo de 103.5 MB, pico de memória viva 3.5 MB
+  rodada 16: acumulado 848 ok, 0 falha(s)
+          fluxo de 103.5 MB, pico de memória viva 3.4 MB
+  rodada 17: acumulado 901 ok, 0 falha(s)
+          fluxo de 103.5 MB, pico de memória viva 3.4 MB
+  rodada 18: acumulado 954 ok, 0 falha(s)
+          fluxo de 103.5 MB, pico de memória viva 3.4 MB
+  rodada 19: acumulado 1007 ok, 0 falha(s)
+          fluxo de 103.5 MB, pico de memória viva 3.4 MB
+  rodada 20: acumulado 1060 ok, 0 falha(s)
+U1=26 U2=7 U4=5 U6=6 U7=3 U8=6 
+Resultado: 1060 aprovados, 0 falha(s).

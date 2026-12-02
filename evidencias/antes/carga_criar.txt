@@ -1,0 +1,6 @@
+Carga: rota=criar taxa=150 req/s concorrência máx.=64 duração=15s aquecimento=3s alvo=http://127.0.0.1:5091/
+Janela medida: 05:29:54 a 05:30:09 UTC
+Requisições: 2250  |  Throughput: 149.4 req/s  |  Erros: 1624 (72.18%)
+Latência (todas)  p50=0.46 ms  p95=169.38 ms  p99=188.49 ms  máx=224.63 ms
+Latência (sucesso) p50=92.66 ms  p95=184.29 ms  p99=218.93 ms
+Status: 201=626  429=1624

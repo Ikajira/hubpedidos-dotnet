@@ -1,0 +1,5 @@
+[OK]    restore (1 s)
+[FALHA] build (2 s) - causa:
+          src/HubPedidos.Application/Importacao/Importadores.cs(28,49): error CA1305: The behavior of 'int.Parse(string)' could vary based on the current user's locale settings. Replace this call in 'ImportadorBaseline.Importar(string)' with a call to 'int.Parse(string, IFormatProvider)'. (https://learn.microsoft.com/dotnet/fundamentals/code-analysis/quality-rules/ca1305) [src/HubPedidos.Application/HubPedidos.Application.csproj]
+Revisão bloqueada na etapa 'build'.
+código de saída: 1

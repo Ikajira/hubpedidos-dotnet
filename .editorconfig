@@ -1,0 +1,43 @@
+# Regras de estilo e qualidade do HubPedidos.
+# Severidade "error" apenas para regras aceitas pela equipe e com baixo índice de falso positivo.
+root = true
+
+[*]
+charset = utf-8
+end_of_line = lf
+insert_final_newline = true
+indent_style = space
+trim_trailing_whitespace = true
+
+[*.{cs,csx}]
+indent_size = 4
+csharp_style_namespace_declarations = file_scoped:suggestion
+csharp_style_var_for_built_in_types = true:suggestion
+csharp_prefer_braces = when_multiline:suggestion
+dotnet_sort_system_directives_first = true
+
+# ── Elevadas a erro (bloqueiam a revisão) ──
+# Formatação dependente de cultura: o lote usa ponto decimal; "1,5" em pt-BR quebraria a importação.
+dotnet_diagnostic.CA1305.severity = error
+# Repassar CancellationToken: sem isso, cancelamento e encerramento coordenado deixam de funcionar.
+dotnet_diagnostic.CA2016.severity = error
+# Template de log constante (log estruturado) e argumentos coerentes com o template.
+dotnet_diagnostic.CA2254.severity = error
+dotnet_diagnostic.CA2017.severity = error
+# Desreferência possivelmente nula.
+dotnet_diagnostic.CS8602.severity = error
+# Descartar objetos IDisposable que a classe possui (semáforo, buffers).
+dotnet_diagnostic.CA1001.severity = error
+
+# ── Mantidas como aviso (revisão humana decide) ──
+dotnet_diagnostic.CA1031.severity = warning
+dotnet_diagnostic.CA1873.severity = warning
+
+# ── Rebaixadas, com justificativa ──
+# Nomes em português no domínio: a regra de sufixo em inglês gera ruído sem ganho.
+dotnet_diagnostic.CA1711.severity = suggestion
+# Projeto didático sem biblioteca pública: ConfigureAwait(false) é usado onde importa, não exigido em todo await.
+dotnet_diagnostic.CA2007.severity = none
+
+[*.{json,csproj,props,slnx,yml}]
+indent_size = 2

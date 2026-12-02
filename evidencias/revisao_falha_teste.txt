@@ -1,0 +1,8 @@
+[OK]    restore (1 s)
+[OK]    build (5 s)
+[OK]    formato (12 s)
+[FALHA] testes (6 s) - causa:
+                    FalhaTesteException: esperado <AltoValor>, obtido <Padrao>
+            [FALHA] U1  Classificar: total exatamente R$ 5.000 (limite) => AltoValor
+Revisão bloqueada na etapa 'testes'.
+código de saída: 1

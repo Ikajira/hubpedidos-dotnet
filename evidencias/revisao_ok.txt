@@ -1,0 +1,6 @@
+[OK]    restore (2 s)
+[OK]    build (2 s)
+[OK]    formato (13 s)
+[OK]    testes (13 s)
+Resultado: 159 aprovados, 0 falha(s).
+Revisão aprovada.

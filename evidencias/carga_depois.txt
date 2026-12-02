@@ -1,0 +1,15 @@
+$ dotnet run -c Release --project bench/HubPedidos.Carga -- http --rota criar --taxa 150 ...
+Carga: rota=criar taxa=150 req/s concorrência máx.=64 duração=15s aquecimento=3s alvo=http://127.0.0.1:5091/
+Janela medida: 05:30:29 a 05:30:44 UTC
+Requisições: 2250  |  Throughput: 150.0 req/s  |  Erros: 0 (0.00%)
+Latência (todas)  p50=7.95 ms  p95=9.32 ms  p99=15.25 ms  máx=17.91 ms
+Latência (sucesso) p50=7.95 ms  p95=9.32 ms  p99=15.25 ms
+Status: 201=2250
+
+$ ... --rota consultar --taxa 200
+Carga: rota=consultar taxa=200 req/s concorrência máx.=64 duração=10s aquecimento=2s alvo=http://127.0.0.1:5091/
+Janela medida: 05:30:47 a 05:30:57 UTC
+Requisições: 2000  |  Throughput: 199.9 req/s  |  Erros: 0 (0.00%)
+Latência (todas)  p50=7.96 ms  p95=8.89 ms  p99=9.37 ms  máx=15.51 ms
+Latência (sucesso) p50=7.96 ms  p95=8.89 ms  p99=9.37 ms
+Status: 200=2000

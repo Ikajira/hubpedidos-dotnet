@@ -1,0 +1,15 @@
+<Solution>
+  <Folder Name="/bench/">
+    <Project Path="bench/HubPedidos.Bench/HubPedidos.Bench.csproj" />
+    <Project Path="bench/HubPedidos.Carga/HubPedidos.Carga.csproj" />
+  </Folder>
+  <Folder Name="/src/">
+    <Project Path="src/HubPedidos.Api/HubPedidos.Api.csproj" />
+    <Project Path="src/HubPedidos.Application/HubPedidos.Application.csproj" />
+    <Project Path="src/HubPedidos.Domain/HubPedidos.Domain.csproj" />
+    <Project Path="src/HubPedidos.Infrastructure/HubPedidos.Infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/HubPedidos.Tests/HubPedidos.Tests.csproj" />
+  </Folder>
+</Solution>
